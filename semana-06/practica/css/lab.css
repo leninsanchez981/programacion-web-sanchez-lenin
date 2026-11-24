@@ -1,0 +1,96 @@
+.laboratorio {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  padding: 25px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.laboratorio .panel {
+  padding: 22px;
+}
+
+.botones-lab {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.botones-lab button,
+#formulario button,
+#limpiar {
+  padding: 11px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #2864e8;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.botones-lab button:hover,
+#formulario button:hover,
+#limpiar:hover {
+  background: #1749b5;
+}
+
+#formulario {
+  display: grid;
+  gap: 10px;
+}
+
+#formulario input,
+#formulario select {
+  padding: 11px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.respuesta {
+  padding: 15px;
+  background: #f1f5fc;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.estado-ok {
+  color: #16803c;
+  font-weight: bold;
+}
+
+.estado-error {
+  color: #d32f2f;
+  font-weight: bold;
+}
+
+.encabezado-historial {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.tabla-contenedor {
+  overflow-x: auto;
+}
+
+.laboratorio table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.laboratorio th,
+.laboratorio td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+}
+
+@media (max-width: 800px) {
+  .laboratorio {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laboratorio HTTP</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/lab.css">
+  <script type="module" src="js/lab.js"></script>
+</head>
+<body>
+  <header class="barra">
+    <h1>Laboratorio HTTP</h1>
+    <a href="index.html">Volver al carrito</a>
+  </header>
+
+  <main class="layout laboratorio">
+    <section class="panel">
+      <h2>Solicitudes rápidas</h2>
+      <p>Prueba diferentes peticiones al servidor.</p>
+
+      <div class="botones-lab">
+        <button data-method="GET" data-url="data/productos.json">GET productos.json</button>
+        <button data-method="GET" data-url="data/ofertas.json">GET ofertas.json</button>
+        <button data-method="HEAD" data-url="data/productos.json">HEAD productos.json</button>
+        <button data-method="GET" data-url="index.html">GET index.html</button>
+        <button data-method="GET" data-url="css/styles.css">GET styles.css</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Solicitud personalizada</h2>
+
+      <form id="formulario">
+        <label for="metodo">Método HTTP</label>
+        <select id="metodo">
+          <option value="GET">GET</option>
+          <option value="HEAD">HEAD</option>
+        </select>
+
+        <label for="url">Ruta del recurso</label>
+        <input id="url" type="text" value="js/calculos.js" required>
+
+        <button type="submit">Enviar solicitud</button>
+      </form>
+    </section>
+
+    <section class="panel">
+      <h2>Respuesta del servidor</h2>
+      <div id="respuesta" class="respuesta">
+        <p>Esperando una solicitud HTTP...</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="encabezado-historial">
+        <h2>Historial de solicitudes</h2>
+        <button id="limpiar" type="button">Limpiar historial</button>
+      </div>
+
+      <div class="tabla-contenedor">
+        <table>
+          <thead>
+            <tr>
+              <th>Método</th>
+              <th>URL</th>
+              <th>Estado</th>
+              <th>Tipo</th>
+              <th>Tamaño</th>
+              <th>Tiempo</th>
+            </tr>
+          </thead>
+          <tbody id="historial">
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
