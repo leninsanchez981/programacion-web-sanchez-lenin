@@ -53,9 +53,9 @@ btnVaciar.addEventListener("click", () => {
 btnConfirmar.addEventListener("click", () => {
   const total = calcularTotales(estado.carrito, estado.envio).total;
   const numero = registrarPedido();
-  mensaje.textContent = `✅ Pedido #${numero} confirmado por ${formatoDinero(total)}. ¡Gracias por tu compra!`;
+  mensaje.textContent = `Pedido #${numero} confirmado por ${formatoDinero(total)}. ¡Gracias por tu compra!`;
   mensaje.hidden = false;
   render();
 });
 
-render(); 
+render();
