@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<mxfile host="app.diagrams.net" modified="2026-11-24T03:07:00.000Z" agent="ChatGPT" version="24.7.17" type="device">
+  <diagram id="http-semana6" name="Comunicación HTTP">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        <mxCell id="title" value="¿CÓMO VIAJA UNA PÁGINA WEB?&lt;br&gt;&lt;b&gt;Comunicación mediante HTTP&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=24;fontColor=#17324D;" vertex="1" parent="1">
+          <mxGeometry x="80" y="25" width="1000" height="55" as="geometry"/>
+        </mxCell>
+        <mxCell id="subtitle" value="Ejemplo práctico: solicitud del catálogo de productos de nuestro carrito web" style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#526579;" vertex="1" parent="1">
+          <mxGeometry x="80" y="82" width="1000" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane_client" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5E0EA;strokeWidth=1.5;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="70" y="135" width="300" height="500" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane_dns" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5E0EA;strokeWidth=1.5;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="435" y="135" width="300" height="500" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane_server" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F7FAFC;strokeColor=#D5E0EA;strokeWidth=1.5;arcSize=12;" vertex="1" parent="1">
+          <mxGeometry x="800" y="135" width="300" height="500" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane_client_label" value="1. CLIENTE" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#2563EB;" vertex="1" parent="1">
+          <mxGeometry x="90" y="150" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane_dns_label" value="2. RESOLUCIÓN DNS" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#159765;" vertex="1" parent="1">
+          <mxGeometry x="455" y="150" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="lane_server_label" value="3. SERVIDOR" style="text;html=1;align=center;verticalAlign=middle;fontStyle=1;fontSize=16;fontColor=#7C3AED;" vertex="1" parent="1">
+          <mxGeometry x="820" y="150" width="260" height="30" as="geometry"/>
+        </mxCell>
+        <mxCell id="browser" value="&lt;b&gt; navegador web &lt;/b&gt;&lt;br&gt;&lt;br&gt;El usuario introduce la URL&lt;br&gt;&lt;br&gt;&lt;b&gt;https://tienda.ejemplo.com&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F1FF;strokeColor=#3B82F6;strokeWidth=2;fontColor=#173B70;fontSize=15;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="105" y="245" width="230" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="dns" value="&lt;b&gt;Sistema DNS&lt;/b&gt;&lt;br&gt;&lt;br&gt;Traduce el nombre de dominio&lt;br&gt;a una dirección IP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F8F1;strokeColor=#16A36A;strokeWidth=2;fontColor=#145A3B;fontSize=15;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="470" y="245" width="230" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="server" value="&lt;b&gt;Servidor web&lt;/b&gt;&lt;br&gt;&lt;br&gt;Recibe la petición,&lt;br&gt;localiza el recurso y&lt;br&gt;prepara la respuesta" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3EAFE;strokeColor=#8B5CF6;strokeWidth=2;fontColor=#4C2C85;fontSize=15;spacing=12;" vertex="1" parent="1">
+          <mxGeometry x="835" y="245" width="230" height="125" as="geometry"/>
+        </mxCell>
+        <mxCell id="e1" value="① Consulta DNS:&lt;br&gt;¿Cuál es la IP del dominio?" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;fontColor=#475569;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="browser" target="dns">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" value="② Respuesta DNS:&lt;br&gt;dirección IP del servidor" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#64748B;strokeWidth=2;endArrow=block;endFill=1;fontColor=#475569;fontSize=12;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="dns" target="browser">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" value="③ Petición HTTP: GET /data/productos.json" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#2563EB;strokeWidth=2.5;endArrow=block;endFill=1;fontColor=#1E40AF;fontSize=13;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="browser" target="server">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="370" y="475"/>
+              <mxPoint x="770" y="475"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="④ Respuesta HTTP: 200 OK&lt;br&gt;Content-Type: application/json" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#0F9D70;strokeWidth=2.5;endArrow=block;endFill=1;fontColor=#08734F;fontSize=13;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="server" target="browser">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="770" y="555"/>
+              <mxPoint x="370" y="555"/>
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="request_note" value="&lt;b&gt;Petición&lt;/b&gt;&lt;br&gt;GET /data/productos.json&lt;br&gt;El navegador solicita el archivo JSON." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EFF6FF;strokeColor=#93C5FD;fontColor=#1E3A8A;fontSize=13;spacing=9;" vertex="1" parent="1">
+          <mxGeometry x="100" y="405" width="260" height="95" as="geometry"/>
+        </mxCell>
+        <mxCell id="response_note" value="&lt;b&gt;Respuesta&lt;/b&gt;&lt;br&gt;200 OK&lt;br&gt;El servidor devuelve los datos del catálogo en formato JSON." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#86EFAC;fontColor=#14532D;fontSize=13;spacing=9;" vertex="1" parent="1">
+          <mxGeometry x="805" y="405" width="260" height="105" as="geometry"/>
+        </mxCell>
+        <mxCell id="browser_finish" value="&lt;b&gt;5. El navegador recibe el JSON&lt;/b&gt;&lt;br&gt;La aplicación procesa los datos y muestra los productos en la página." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF8E7;strokeColor=#E6B84C;strokeWidth=1.5;fontColor=#624B16;fontSize=13;spacing=10;" vertex="1" parent="1">
+          <mxGeometry x="220" y="665" width="700" height="65" as="geometry"/>
+        </mxCell>
+        <mxCell id="footer" value="Nota: DNS permite localizar el servidor. Después, HTTP transporta la petición y la respuesta. En HTTPS, la comunicación HTTP está protegida mediante TLS." style="text;html=1;align=center;verticalAlign=middle;fontSize=12;fontColor=#526579;" vertex="1" parent="1">
+          <mxGeometry x="90" y="750" width="980" height="42" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
