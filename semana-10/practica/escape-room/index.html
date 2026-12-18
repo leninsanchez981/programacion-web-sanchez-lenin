@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escape room de bugs · Tienda Tech</title>
+  <link rel="stylesheet" href="escape.css">
+  <script type="module" src="escape.js"></script>
+</head>
+<body>
+  <header class="cabecera">
+    <p class="antetitulo">Programación Web · Semana 10</p>
+    <h1>🔐 Escape room de bugs</h1>
+    <p>La Tienda Tech recibió 5 reclamos de clientes. Cada uno es un <strong>candado</strong>: abre el archivo
+      <code>retos/retoN.js</code> en VS Code, encuentra el error, arréglalo, guarda y pulsa <strong>Comprobar</strong>.
+      Cada candado abierto te da un código. Con los 5 códigos abres la salida.</p>
+    <div class="marcador">
+      <span id="abiertos">0 / 5 candados</span>
+      <span id="tiempo">⏱ 0:00</span>
+      <button type="button" id="btnComprobar">▶ Comprobar mis arreglos</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="candados" class="candados" aria-live="polite"></section>
+
+    <section class="salida">
+      <h2>🚪 La salida</h2>
+      <p>Escribe los 5 códigos en orden, separados por guiones (por ejemplo <code>XXX-XXX-XXX-XXX-XXX</code>).</p>
+      <form id="formSalida" class="form-salida">
+        <input type="text" id="codigoSalida" autocomplete="off" placeholder="XXX-XXX-XXX-XXX-XXX" aria-label="Código de salida" required>
+        <button type="submit">Abrir la salida</button>
+      </form>
+      <p id="resultadoSalida" class="resultado-salida" hidden></p>
+    </section>
+  </main>
+</body>
+</html>
