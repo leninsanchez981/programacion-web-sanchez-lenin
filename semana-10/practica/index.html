@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito 10.0 · Errores bajo control</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+
+<body>
+  <header class="barra">
+    <h1>Tienda Tech · Carrito 10.0</h1>
+    <p class="carrito-icono">
+      🛒 <span id="badge" class="badge">0</span>
+    </p>
+  </header>
+
+  <main class="layout">
+
+    <!-- Catálogo de productos -->
+    <section class="panel">
+      <h2>Catálogo tecnológico</h2>
+
+      <div
+        id="estadoCarga"
+        class="estado-carga cargando"
+        role="status"
+        aria-live="polite"
+      >
+        ⏳ Cargando productos…
+      </div>
+
+      <button
+        type="button"
+        id="btnReintentar"
+        hidden
+      >
+        Reintentar
+      </button>
+
+      <div id="estadisticas" class="estadisticas"></div>
+
+      <div class="filtros">
+        <input
+          type="search"
+          id="buscar"
+          placeholder="Buscar producto..."
+        >
+
+        <select id="categoria">
+          <option value="todas">Todas las categorías</option>
+        </select>
+
+        <select id="orden">
+          <option value="default">Orden original</option>
+          <option value="precio-asc">Precio: menor a mayor</option>
+          <option value="precio-desc">Precio: mayor a menor</option>
+          <option value="nombre">Nombre: A-Z</option>
+          <option value="calificacion">Mejor calificación</option>
+        </select>
+      </div>
+
+      <p id="sinResultados" class="vacio" hidden>
+        No hay productos que coincidan con la búsqueda.
+      </p>
+
+      <div id="catalogo" class="catalogo"></div>
+    </section>
+
+    <!-- Carrito de compras -->
+    <section class="panel">
+      <h2>Tu carrito</h2>
+
+      <p id="carritoVacio" class="vacio">
+        Tu carrito está vacío. Agrega productos del catálogo.
+      </p>
+
+      <ul id="listaCarrito" class="lista-carrito"></ul>
+
+      <label for="envio">Envío</label>
+
+      <select id="envio">
+        <option value="retiro">Retiro en el local</option>
+        <option value="cuenca">Envío dentro de Cuenca</option>
+        <option value="nacional">Envío nacional</option>
+      </select>
+
+      <div id="resumen" class="resumen"></div>
+
+      <div class="acciones">
+        <button
+          type="button"
+          id="btnConfirmar"
+          class="principal"
+          disabled
+        >
+          Confirmar pedido
+        </button>
+
+        <button
+          type="button"
+          id="btnVaciar"
+          class="secundario"
+          disabled
+        >
+          Vaciar carrito
+        </button>
+      </div>
+
+      <p id="mensaje" class="mensaje" hidden></p>
+    </section>
+
+  </main>
+</body>
+</html>
